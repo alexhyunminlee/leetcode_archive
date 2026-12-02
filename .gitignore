@@ -22,6 +22,11 @@ ENV/
 /.quarto/
 **/_site/
 **/.quarto/
+# rendered write-ups (regenerate with `quarto render <file>.qmd`)
+SQL/**/*.html
+SQL/**/*_files/
+python/**/*.html
+python/**/*_files/
 
 # Jupyter
 .ipynb_checkpoints/
